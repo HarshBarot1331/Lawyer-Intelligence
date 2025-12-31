@@ -1,0 +1,21 @@
+Admin :
+ login
+ Admin_AddAct.php 
+ SendGmailForm.php
+
+
+
+lawyer :
+register.php
+login.php
+home
+
+
+customer:
+ register
+ login
+ home
+ DisplayLawyer.php
+ ViewLawyerDetail.php
+
+
